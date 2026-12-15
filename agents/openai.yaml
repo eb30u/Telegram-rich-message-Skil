@@ -1,0 +1,14 @@
+interface:
+  display_name: Telegram Rich HTML
+  short_description: طراحی و تست پیام فارسی، عکس و ایموجی سفارشی تلگرام
+  default_prompt: با $telegram-rich-html یک پیام فارسی راست‌به‌چپ با عکس و دکمه بساز
+    و قبل از ارسال تست کن.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
