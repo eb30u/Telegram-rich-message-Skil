@@ -26,12 +26,12 @@ python scripts/rich_message.py --template motion --chat-id 123 --sample-files
 
 > با `$telegram-rich-html` یک پیام فارسی برای گزارش پیشرفت بساز. عکس، جدول و دکمهٔ «به‌روزرسانی» داشته باشد. درخواست ویرایش همین پیام را هم آماده کن و هیچ‌کدام را نفرست.
 
-## Install from this branch
+## Install
 
 Run in the agent's skills directory or extract the ZIP there. Keep `SKILL.md` at the root of `telegram-rich-html`.
 
 ```sh
-git clone --branch improve/telegram-rich-html https://github.com/eb30u/Telegram-rich-message-Skil.git telegram-rich-html
+git clone https://github.com/eb30u/Telegram-rich-message-Skil.git telegram-rich-html
 cd telegram-rich-html
 python -m unittest discover -s scripts
 python scripts/examples.py
