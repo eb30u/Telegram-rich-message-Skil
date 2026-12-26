@@ -40,4 +40,18 @@ Prefer one clear button over competing actions. Put a destructive action behind 
 
 Rich limits are 32768 text characters including emoji alternatives and formula source, 500 blocks including nested blocks, list items and rows, 16 levels, 50 media and 20 table columns. Split by complete sections while building, preserve headings/links and repeat table headers where appropriate. Rebind only used media per request. Never slice raw tags. For large code, attach a document.
 
-The included checker prefers quoted attributes, explicit closing tags, lowercase tags, no comments, simple tables and standard HTTP(S) buttons. It omits some valid forms such as maps, rowspan, advanced buttons and uncommon emoji sequences. It estimates depth and block count using the HTML tree. Keep margin when close to limits. Validate unsupported features against the official definition or a test chat.
+## Maps and merged cells
+
+Use a dedicated map block or place it first inside a figure with an optional caption. Check longitude and latitude separately. Verify that sharing the location is appropriate.
+
+```html
+<figure><tg-map lat="35.7" long="51.4" zoom="11"/><figcaption>تهران</figcaption></figure>
+<table compact><caption>گزارش روزانه</caption>
+<tr><th rowspan="2" valign="middle">فصل ۷</th><td>ترجمه</td><td>کامل</td></tr>
+<tr><td colspan="2" align="center">بازبینی در جریان است</td></tr>
+</table>
+```
+
+Zoom is optional and ranges from 0 to 24. Each rowspan reserves its columns in later rows. A colspan must fit the available space without crossing a reserved column. A table caption comes before the rows.
+
+The checker uses lowercase tags, quoted attributes, explicit closing tags except for void elements, and no comments. It estimates depth and block count using the HTML tree and counts maps toward the media budget conservatively. Keep margin when close to limits. Advanced buttons and uncommon emoji sequences can require direct schema checks. See [offline recipes](offline.md) for the supported keyboard subset, splitting and byte offsets.
