@@ -1,6 +1,6 @@
 # Verification notes
 
-Baseline checked 12 December 2026 against Bot API 10.5. Use primary sources for the contract. Treat community reports as test cases.
+The offline profile targets Bot API 10.5. Check the [Rich limits](https://core.telegram.org/bots/api#rich-message-limits), [map zoom](https://core.telegram.org/bots/api#inputrichblockmap), [table cells](https://core.telegram.org/bots/api#richblocktablecell) and [caption edits](https://core.telegram.org/bots/api#editmessagecaption) when changing those checks. Treat community reports as test cases.
 
 ## Primary references
 

@@ -1,35 +1,41 @@
 ---
 name: telegram-rich-html
-description: "Design, implement and debug Telegram Rich HTML and classic HTML, Persian RTL bot UI, photo and file messages, custom Premium emoji, keyboards, captions, streaming, edits and TDLib user sessions. Use for ریچ مسیج، پیام تلگرام، ایموجی پریمیوم، دکمه شیشه‌ای، سلف‌بات, sendRichMessage, parse_mode, entity errors or Telegram bot output in any language."
+description: "Build, edit, split and debug Telegram Rich HTML, classic bot HTML and captions. Use for sendRichMessage, Persian RTL posts, inline keyboards, custom emoji, media bindings, streaming drafts and Telegram parse errors (ریچ مسیج، پیام فارسی تلگرام، دکمه شیشه‌ای، ایموجی پریمیوم، خطای پارس). Includes TDLib user-session guidance."
 ---
 
 # Telegram Rich HTML
 
-## Choose the transport before writing markup
+## Choose the outgoing operation
 
-1. Inspect the project, dependency lock, actual sender, target chat type and direct vs inline/business path. Distinguish a Bot API token from a logged-in user. Use [accounts and SDKs](references/integration.md) for self-bots, TDLib, aiogram and grammY. Never infer owner Premium from the recipient.
-2. For requested Rich HTML, structured layouts, documents among paragraphs, tables, or RTL control, prefer `sendRichMessage` with `rich_message: {html: ..., is_rtl: true}` for Persian. Supply exactly one of html, markdown, blocks. Omit parse_mode and text. For simple notices use `sendMessage` with text and HTML parse_mode. Use `sendPhoto` for a conventional image and caption. Keep the original intent when repairing a payload.
-3. Read [formatting and media](references/formatting.md) before building. Choose one main action. Show outcome first, keep IDs and filenames isolated, collapse secondary detail. Use real Persian نیم‌فاصله. Avoid padding, ASCII frames, repeated icons and decorative tables. Keep URLs and machine identifiers intact. Never insert arbitrary user HTML. Escape values once and allowlist links per project.
-4. For Premium emoji, stickers, or button icons follow [custom emoji](references/emoji.md). Default to matching Unicode when authorization or ID is unknown. Compare returned message fields on sends and edits.
-5. Implement in the existing code path if requested. Keep view builders separate from transport. Preserve routing, reply targets, localization, callback handlers and accessibility. Do not add mock actions or unrelated dependencies. If a user asks for samples, give real request shapes, required substitutions, minimal integration code and a fallback.
+Inspect the actual sender, installed SDK, chat type, existing handler and desired result. Preserve the user's transport when fixing a broken payload. Check [integration](references/integration.md) for aiogram, grammY, TDLib user sessions, native blocks, inline edits, business sends and streaming.
 
-## Preflight every generated HTML example
+| Intent | Method and content |
+|---|---|
+| Notice or simple formatting | `sendMessage` with `text` and `parse_mode: "HTML"` |
+| Photo with a caption | `sendPhoto` with `photo`, `caption` and HTML mode |
+| Headings, tables, maps, embedded files, collapsible details or explicit RTL | `sendRichMessage` with `rich_message.html`. Set `rich_message.is_rtl` for Persian. Omit `text` and `parse_mode`. Use exactly one of HTML, Markdown or blocks. |
+| Change an existing message | `editMessageText` with classic or Rich content. Use `editMessageCaption` for a caption. Keep the target ID and explicitly preserve any required keyboard. |
+| Stream a private preview | `sendRichMessageDraft` with stable nonzero draft ID. On normal completion send the final message once, without draft-only tags. |
 
-Resolve paths relative to this skill's directory. Run Python 3.10+ locally. None of these commands contacts Telegram.
+## Compose for the reader
+
+- Lead with the result or next action. In Persian use نیم‌فاصله, keep filenames and identifiers intact in `code` and avoid decorative spacing. Make each button describe its effect. Keep callback handlers, routing, localization and reply targets intact.
+- Use [formatting and media](references/formatting.md) for tag rules, anchors, file bindings and limits. Escape inserted values once. Use raw URLs in JSON fields and escape them in HTML attributes. Validate destinations against the project's allowlist.
+- For custom emoji or keyboard icons, follow [emoji access and lookup](references/emoji.md). Prefer matching Unicode when access or the ID is unknown. Check returned IDs on both sends and edits.
+- When implementing, separate the view builder from transport. For a sample, give the method, payload, substitutions and any required handler or upload. A working [Persian template](assets/report.html) has a photo, collapsible table and [keyboard](assets/keyboard.json).
+- For a progress edit, compare the proposed text, media and controls with the last known state. Skip an unchanged edit. When demonstrating both calls, show a real state change such as queued to ready and label sample values.
+
+## Check offline first
+
+Run from the skill directory with Python 3.10+ and UTF-8 input. On Windows `py -3.12` can replace `python`.
 
 ```sh
-python3 scripts/examples.py
-python3 scripts/test_html.py
-printf '%s' '<h2>آماده شد</h2><p>فایل را دریافت کن.</p>' | python3 scripts/telegram_html.py rich
-python3 scripts/telegram_html.py rich message.html --media bindings.json
+python scripts/plan.py rich assets/report.html --chat-id 123 --media assets/media.json --keyboard assets/keyboard.json
+python scripts/telegram_html.py classic message.html
 ```
 
-Use `classic`, `caption`, `rich` or `draft`. The optional JSON file is the inner media array. For native blocks validate against the SDK or the exact official schema. Use `scripts/telegram_html.py` for escaping helpers, UTF-16 spans, eligibility, validation and response comparison. Use `scripts/examples.py` for eight sample requests, lookup, JSON and multipart transport. When importing, place both modules together on the Python path. Tests mock I/O. Run project tests too.
+See [offline recipes](references/offline.md) for edits, long responses, RTL/LTR, drafts, keyboards and locating a parser byte offset. The planner prints complete request data, so keep private output local. Run project tests for integration changes. For unsupported constructs or a version mismatch, verify against [official references](references/evidence.md) and the installed SDK. The checker covers a conservative HTML subset of Bot API 10.5.
 
-Treat preflight as a conservative subset. Count estimates, Unicode shape and URL syntax cannot certify Telegram parsing, safety, pack availability, credentials, permissions, layout or successful delivery. Diagnose unsupported valid constructs using [formatting](references/formatting.md) and current docs. Avoid rewriting valid project features solely to fit this checker.
+## Verify the outcome
 
-## Verify and report
-
-Use only an authorized destination for a live test. Keep credentials and chat contents out of logs. When sending is outside scope, return a dry run. On real sends verify `ok`, returned content, media, keyboard and custom emoji IDs. Inspect mobile rendering if available. A Boolean result cannot prove rendering. Never silently double-post on timeout or emoji degradation. Explain any fallback or unverified point in the user's language.
-
-Use [evidence and troubleshooting](references/evidence.md) for version changes, known edit issues and a test matrix. Refresh official documentation for changing capabilities. Baseline is Bot API 10.5.
+Keep a drafting request offline. Send or edit only for an authorized destination. Never log tokens. Check the API result, actual media, keyboard, emoji and client rendering where possible. A Boolean result leaves rendering unverified. After a timeout or a missing emoji, check the existing message before any retry. Report what was validated, any fallback, and what remains unverified in the user's language.
