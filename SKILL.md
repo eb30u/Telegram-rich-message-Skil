@@ -26,6 +26,7 @@ Inspect the actual sender, installed SDK, chat type, existing handler and desire
 
 ## Compose for the reader
 
+- For Persian text in generated charts, covers and videos, use a Persian typeface such as Vazirmatn with RTL shaping and language `fa`. Verify ی, ک, ۴, ۵, ۶ and نیم‌فاصله at phone size. Keep identifiers and URLs verbatim. Apply fonts in the artwork or offline preview only. Telegram clients choose the font for message text.
 - Lead with the result or next action. In Persian use نیم‌فاصله, keep filenames and identifiers intact in `code` and avoid decorative spacing. Make each button describe its effect. Keep callback handlers, routing, localization and reply targets intact.
 - Use [formatting and media](references/formatting.md) for tag rules, anchors, file bindings and limits. Escape inserted values once. Use raw URLs in JSON fields and escape them in HTML attributes. Validate destinations against the project's allowlist.
 - For custom emoji or keyboard icons, follow [emoji access and lookup](references/emoji.md). Prefer matching Unicode when access or the ID is unknown. Check returned IDs on both sends and edits.
