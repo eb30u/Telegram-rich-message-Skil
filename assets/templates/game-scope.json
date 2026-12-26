@@ -1,0 +1,34 @@
+{
+  "html": "<h2>فارسی‌ساز بازی Wolfenstein: The Old Blood</h2><p>توسط فارسی گیم باز برای PC منتشر شد.</p><tg-collage><img src=\"tg://photo?id=shot_1\"/><img src=\"tg://photo?id=shot_2\"/><img src=\"tg://photo?id=shot_3\"/><img src=\"tg://photo?id=shot_4\"/></tg-collage><p>🔹 علاوه بر زیرنویس‌ها، منوها، متن مأموریت‌ها، آموزش‌ها و نامه‌های داخل بازی هم فارسی شدن.</p><p><b>قیمت اعلام‌شده در زمان انتشار ۷۵٬۰۰۰ تومان</b></p><tg-button-row align=\"center\"><tg-button type=\"url\" style=\"primary\" url=\"https://farsizitbaz.ir/shop/aaa/%d9%81%d8%a7%d8%b1%d8%b3%db%8c-%d8%b3%d8%a7%d8%b2-wolfenstein-the-old-blood/\">مشاهدهٔ قیمت و خرید از سازنده</tg-button></tg-button-row><footer>#farsigamebaz  #PC</footer>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "shot_1",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_1"
+      }
+    },
+    {
+      "id": "shot_2",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_2"
+      }
+    },
+    {
+      "id": "shot_3",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_3"
+      }
+    },
+    {
+      "id": "shot_4",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_4"
+      }
+    }
+  ]
+}

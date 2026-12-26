@@ -1,0 +1,34 @@
+{
+  "html": "<h2>فارسی‌ساز بازی Beat Cop</h2><p>توسط تیم اژدهای آبی برای PC منتشر شد.</p><tg-slideshow><img src=\"tg://photo?id=shot_1\"/><img src=\"tg://photo?id=shot_2\"/><img src=\"tg://photo?id=shot_3\"/><img src=\"tg://photo?id=shot_4\"/></tg-slideshow><p>🚔 یه زمانی کارآگاه بودی، حالا باید تو خیابون‌های بروکلین ماشین‌های بدپارک رو جریمه کنی! بین این گشت‌زنی‌ها باید بفهمی کی برات پاپوش دوخته.</p><blockquote><p>⚠️ دیالوگ‌های بازی شامل الفاظ رکیکه و تیم ترجمه هم سانسورشون نکرده.</p></blockquote><p><b>قیمت زمان معرفی با تخفیف ۶۵٬۰۰۰ تومان بود. قیمت اصلی ۸۰٬۰۰۰ تومان.</b></p><tg-button-row align=\"center\"><tg-button type=\"url\" style=\"primary\" url=\"https://blue-dragon.ir/beat-cop\">مشاهدهٔ قیمت و خرید از اژدهای آبی</tg-button></tg-button-row><footer>#BlueDragon  #PC</footer>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "shot_1",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_1"
+      }
+    },
+    {
+      "id": "shot_2",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_2"
+      }
+    },
+    {
+      "id": "shot_3",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_3"
+      }
+    },
+    {
+      "id": "shot_4",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "html": "<h2>فارسی‌ساز بازی LEGO The Hobbit</h2><p>توسط تیم اژدهای آبی برای PC به‌صورت رایگان منتشر شد.</p><tg-collage><img src=\"tg://photo?id=shot_1\"/><img src=\"tg://photo?id=shot_2\"/><img src=\"tg://photo?id=shot_3\"/><img src=\"tg://photo?id=shot_4\"/></tg-collage><p>این بار با بیلبو و رفقاش راهی سرزمین میانه می‌شیم، اونم از نوع لگوییش! 😁</p><p><b>📷 چند تصویر از فارسی‌ساز داخل بازی</b></p><tg-button-row align=\"center\"><tg-button type=\"url\" style=\"primary\" url=\"https://blue-dragon.ir/lego-the-hobbit\">دریافت رایگان از سایت اژدهای آبی</tg-button></tg-button-row><footer>#BlueDragon  #PC</footer>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "shot_1",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_1"
+      }
+    },
+    {
+      "id": "shot_2",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_2"
+      }
+    },
+    {
+      "id": "shot_3",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_3"
+      }
+    },
+    {
+      "id": "shot_4",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_4"
+      }
+    }
+  ]
+}

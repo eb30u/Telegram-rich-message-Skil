@@ -1,11 +1,13 @@
 ---
 name: telegram-rich-html
-description: "Build and debug Telegram Rich HTML, Rich Markdown, native JSON blocks, classic bot HTML and captions. Includes Persian templates, multimedia, collages, slideshows and multipart uploads. Use for sendRichMessage, Persian RTL posts, inline keyboards, custom emoji, media bindings, streaming drafts and Telegram parse errors (ریچ مسیج، پیام فارسی تلگرام، دکمه شیشه‌ای، ایموجی پریمیوم، خطای پارس). Includes TDLib user-session guidance."
+description: "Build and debug Telegram Rich HTML, Rich Markdown, native JSON blocks, classic bot HTML and captions. Merge Persian game localization announcements, screenshots and download posts (فارسی‌ساز بازی، فارسی‌باز، ادغام پست و عکس نمونه). Use for sendRichMessage, Persian RTL posts, galleries, multipart uploads, inline keyboards, custom emoji, streaming drafts, TDLib and Telegram parse errors (ریچ مسیج، دکمه شیشه‌ای، خطای پارس)."
 ---
 
 # Telegram Rich HTML
 
 ## Start from the requested message
+
+- For Persian game releases and forwarded screenshot batches, read [game localization posts](references/game-posts.md). Group by game and release, inspect the images, preserve the channel's announcement voice and use the nine `game-*` layouts or the offline composer. Keep links, hashtags and media specific to the new release.
 
 - For a design or working example pick a [Persian template](references/templates.md). Use the [offline gallery](assets/gallery.html) to preview samples or copy JSON when requested. Its layout is illustrative. The weekly report ships with a chart and CSV. The night-mode guide ships with a silent MP4 animation. For a ready-to-upload mixed group, choose `collage` (Kashan, two photos and a video) or `slideshow` (Tehran bazaar, three photos and a video, followed by a map). Use `--sample-files` to check the bundled files. Keep photo credits with the samples. Distinguish included files from sample IDs, URLs, destinations and unimplemented callbacks.
 - For Rich Markdown, native blocks, mixed uploads, inline results, ephemeral replies, advanced buttons or method options use [Rich formats and operations](references/rich.md). Keep existing authored Markdown intact. For structured data use typed blocks to keep literal text separate from markup. For large HTML, split only at independent boundaries.

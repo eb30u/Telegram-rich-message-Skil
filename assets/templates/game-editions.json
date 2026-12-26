@@ -1,0 +1,34 @@
+{
+  "html": "<h2>فارسی‌ساز بازی GTA Vice City</h2><p>توسط فن‌ساب برای PC منتشر شد.</p><tg-slideshow><img src=\"tg://photo?id=shot_1\"/><img src=\"tg://photo?id=shot_2\"/><img src=\"tg://photo?id=shot_3\"/><img src=\"tg://photo?id=shot_4\"/></tg-slideshow><p><b>✅ تست‌شده روی هر سه نسخهٔ کلاسیک، ریمستر و نکست‌جن</b></p><details><summary>چه بخش‌هایی فارسی شدن؟</summary><p>زیرنویس‌ها، رابط کاربری و آموزش‌ها. تیم برای متن‌های بازی سه فونت مختلف گذاشته و آموزش‌ها و متن‌های بلند رو راست‌چین کرده.</p></details><p>قیمت زمان معرفی ۶۰٬۰۰۰ تومان</p><tg-button-row align=\"center\"><tg-button type=\"url\" style=\"primary\" url=\"https://fansub.ir/game/gta-vice-city/pc\">صفحهٔ خرید فن‌ساب</tg-button></tg-button-row><tg-button-row align=\"center\"><tg-button type=\"url\" style=\"primary\" url=\"https://t.me/farsibaz/16488\">هر ۱۰ تصویر فارسی‌ساز</tg-button></tg-button-row><footer>#Fansub  #PC</footer>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "shot_1",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_1"
+      }
+    },
+    {
+      "id": "shot_2",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_2"
+      }
+    },
+    {
+      "id": "shot_3",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_3"
+      }
+    },
+    {
+      "id": "shot_4",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_4"
+      }
+    }
+  ]
+}

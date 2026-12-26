@@ -1,0 +1,34 @@
+{
+  "html": "<h2>فارسی‌ساز بازی 9 Kings</h2><p>توسط تیم اژدهای آبی برای PC منتشر شد.</p><tg-slideshow><img src=\"tg://photo?id=shot_1\"/><img src=\"tg://photo?id=shot_2\"/><img src=\"tg://photo?id=shot_3\"/><img src=\"tg://photo?id=shot_4\"/></tg-slideshow><p>👑 با چند تا کارت شروع می‌کنی، ولی اینکه آخرش چه ارتشی داشته باشی به انتخاب‌های خودت بستگی داره.</p><table striped><tr><th>قیمت اصلی</th><th>تخفیف زمان معرفی</th></tr><tr><td>۷۵٬۰۰۰ تومان</td><td>۵۹٬۰۰۰ تومان</td></tr></table><p>پ.ن. ویدیوی گیم‌پلی هم توی سایت تیم هست.</p><tg-button-row align=\"center\"><tg-button type=\"url\" style=\"primary\" url=\"https://blue-dragon.ir/9-kings\">ویدیوی گیم‌پلی و قیمت امروز</tg-button></tg-button-row><footer>#BlueDragon  #PC</footer>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "shot_1",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_1"
+      }
+    },
+    {
+      "id": "shot_2",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_2"
+      }
+    },
+    {
+      "id": "shot_3",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_3"
+      }
+    },
+    {
+      "id": "shot_4",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_4"
+      }
+    }
+  ]
+}

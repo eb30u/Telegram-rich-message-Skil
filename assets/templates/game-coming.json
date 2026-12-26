@@ -1,0 +1,27 @@
+{
+  "html": "<h2>فارسی‌ساز بازی Gravity Rush Remastered</h2><p>توسط تیم FarsiZX برای PC به‌صورت رایگان منتشر شد.</p><tg-slideshow><img src=\"tg://photo?id=shot_1\"/><img src=\"tg://photo?id=shot_2\"/><img src=\"tg://photo?id=shot_3\"/></tg-slideshow><p>کَت هم فارسی‌زبان شد! 😄 اینم چند تصویر از منو و دیالوگ‌های بازی.</p><blockquote><p>پ.ن. تیم گفته نسخهٔ PS4 هم در راهه. فایل این پست برای کامپیوتره.</p></blockquote><tg-button-row align=\"center\"><tg-button type=\"url\" style=\"primary\" url=\"https://t.me/farsibaz/16506\">مشاهدهٔ فایل PC در کانال • ۶ مگابایت</tg-button></tg-button-row><footer>#FarsiZX  #PC</footer>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "shot_1",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_1"
+      }
+    },
+    {
+      "id": "shot_2",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_2"
+      }
+    },
+    {
+      "id": "shot_3",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_3"
+      }
+    }
+  ]
+}

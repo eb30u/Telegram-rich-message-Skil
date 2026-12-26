@@ -1,0 +1,27 @@
+{
+  "html": "<h2>فارسی‌ساز بازی Dreamscaper | رویاباف</h2><p>توسط تیم افسانه‌ای از نبردهای بزرگ برای PC به‌صورت رایگان منتشر شد.</p><tg-slideshow><img src=\"tg://photo?id=shot_1\"/><img src=\"tg://photo?id=shot_2\"/><img src=\"tg://photo?id=shot_3\"/></tg-slideshow><blockquote><p>📌 طبق اعلام تیم، فارسی‌ساز روی نسخه‌های GOG و FitGirl تست شده.</p></blockquote><p>🌙 این بار قراره توی خواب با کابوس‌هات بجنگی. چند تصویر از ترجمهٔ بازی رو هم براتون گذاشتیم.</p><tg-button-row align=\"center\"><tg-button type=\"url\" style=\"primary\" url=\"https://t.me/LegendOfGreat_Battles/228\">دریافت از کانال سازنده</tg-button></tg-button-row><tg-button-row align=\"center\"><tg-button type=\"url\" style=\"primary\" url=\"https://t.me/farsibaz/16458\">فایل PC در پست فارسی‌باز</tg-button></tg-button-row><footer>#LegendOfGreat_Battles  #PC</footer>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "shot_1",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_1"
+      }
+    },
+    {
+      "id": "shot_2",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_2"
+      }
+    },
+    {
+      "id": "shot_3",
+      "media": {
+        "type": "photo",
+        "media": "attach://shot_3"
+      }
+    }
+  ]
+}

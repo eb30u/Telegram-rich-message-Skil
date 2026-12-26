@@ -2,7 +2,9 @@
 
 Build and debug Telegram bot messages with a Persian-first agent skill. Plan Rich HTML, Rich Markdown, native JSON blocks, classic text, photo captions, draft previews, inline results and edits. Validate keyboard actions, media bindings, maps, tables and custom emoji offline with Python 3.10+ and the standard library.
 
-## ۲۲ قالب فارسی ریچ‌مسیج
+## ۳۱ قالب فارسی ریچ‌مسیج
+
+[۹ قالب خبر فارسی‌ساز بازی](references/game-posts.md) برای ادغام متن، تصاویر نمونه و مسیر دریافت در یک پیام اضافه شده است. در [گالری بازی](assets/gallery.html#game-story) جایگاه‌های `shot_1` و بعدی را با عکس‌های خودتان پر کنید. پیش‌نمایش عکس‌ها محلی است. برای ساخت JSON با تعداد عکس دلخواه از ابزار آفلاین `scripts/game_post.py` استفاده کنید.
 
 [گالری آفلاین](assets/gallery.html) · [فهرست قالب‌ها و فایل‌های لازم](references/templates.md) · [راهنمای فنی](references/rich.md)
 
