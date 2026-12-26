@@ -1,0 +1,18 @@
+{
+  "is_rtl": true,
+  "blocks": [
+    {
+      "type": "heading",
+      "size": 2,
+      "text": "گزارش در حال آماده‌سازی است"
+    },
+    {
+      "type": "paragraph",
+      "text": "داده‌های هفت روز را خواندم."
+    },
+    {
+      "type": "thinking",
+      "text": "در حال ترسیم نمودار…"
+    }
+  ]
+}

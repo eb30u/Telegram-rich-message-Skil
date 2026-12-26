@@ -9,7 +9,8 @@ import re
 import sys
 from copy import deepcopy
 from pathlib import Path
-from urllib.parse import urlsplit
+from rich_parts import file_reference, media_parts, require, web
+from inline_keyboard import HTML_FLAGS, html_action, validate_keyboard
 from xml.etree import ElementTree as ET
 from layout import check_map, check_table
 
@@ -24,10 +25,6 @@ def locate(text, offset):
     return {"byte_offset": offset, "line": prefix.count("\n") + 1,
             "column": len(prefix.rpartition("\n")[2]) + 1,
             "character_index": len(prefix), "byte_in_character": offset - start}
-
-def require(ok, reason):
-    if not ok:
-        raise ValueError(reason)
 
 def u16(text):
     return len(text.encode("utf-16-le")) // 2
@@ -78,27 +75,6 @@ def inspect_result(result, expected):
     missing = collections.Counter(expected) - seen
     return {"state":"missing" if missing else "matched","missing":dict(missing)}
 
-def web(url):
-    require(isinstance(url,str), "expected URL string")
-    p=urlsplit(url)
-    require(p.scheme in ("http","https") and p.hostname and p.username is None and
-            not re.search(r"[\s\\\x00-\x1F\x7F]",url), "expected absolute HTTP(S) URL without credentials")
-    _ = p.port
-    return url
-
-def file_reference(ref, *, reuse_only=False):
-    """Return the required multipart part, if any. Never open a local path."""
-    require(isinstance(ref, str) and ref, "missing file reference")
-    if reuse_only:
-        require("://" not in ref, "use a previous file_id in drafts")
-    if ref.startswith("attach://"):
-        require(re.fullmatch("attach://[A-Za-z0-9_-]+", ref), "bad multipart name")
-        return ref[9:]
-    if "://" in ref:
-        web(ref)
-    else:
-        require(re.fullmatch("[A-Za-z0-9_-]+", ref), "expected file_id, HTTP(S), or attach://part")
-
 LIMITS = {"caption": 1024, "classic": 4096, "rich": 32768, "draft": 32768}
 VOID = {"img", "br", "hr", "input", "tg-map"}
 
@@ -117,9 +93,9 @@ ATTR={
  "td":"colspan rowspan align valign","th":"colspan rowspan align valign","img":"src tg-spoiler alt",
  "tg-map":"lat long zoom",
  "video":"src tg-spoiler","audio":"src","tg-document":"src","tg-button-row":"align",
- "tg-button":"type style url data text"
+ "tg-button":"type style url data text query forward-text " + " ".join(sorted(HTML_FLAGS))
 }
-FLAGS=set("expandable open checked reversed bordered striped compact tg-spoiler".split())
+FLAGS=HTML_FLAGS | set("expandable open checked reversed bordered striped compact tg-spoiler".split())
 TAG=re.compile(r"""<([a-z][a-z0-9-]*)((?:\s+[a-z-]+(?:=(?:"[^"<>]*"|'[^'<>]*'))?)*)\s*(/?)>""")
 ATTR_TOKEN=re.compile(r"""(\s+)([a-z-]+)(=("[^"]*"|'[^']*'))?""")
 
@@ -137,7 +113,7 @@ def parse(s,rich):
         attrs=ATTR_TOKEN.sub(attr,attrs)
         if t in VOID:
             closed="/"
-        else:
+        elif t != "video":
             require(not closed, f"use an explicit closing tag for {t}")
         return f"<{t}{attrs}{closed}>"
     rest=re.sub(r"</[a-z][a-z0-9-]*>", "",TAG.sub("",s))
@@ -150,7 +126,8 @@ def parse(s,rich):
     except ET.ParseError as exc:
         raise ValueError(f"unbalanced or invalid HTML ({exc})") from None
 
-def check(source, mode="rich", media=()):
+def check(source, mode="rich", media=(), *, reuse_only=False):
+    reuse_only = reuse_only or mode == "draft"
     require(mode in ("classic","caption","rich","draft"),"invalid mode")
     rich=mode in ("rich","draft")
     require(isinstance(media, (list, tuple)), "expected an array of media bindings")
@@ -164,9 +141,8 @@ def check(source, mode="rich", media=()):
         key,m=b.get("id"),b["media"]
         require(isinstance(key,str) and re.fullmatch("[A-Za-z0-9_-]{1,64}",key) and key not in bound,"bad or duplicate media id")
         require(isinstance(m.get("type"), str), "missing media type")
-        part = file_reference(m.get("media"), reuse_only=mode=="draft")
-        if part:
-            parts.add(part)
+        require(set(b) == {"id","media"}, "expected id and media only")
+        parts.update(media_parts(m, reuse_only=reuse_only))
         bound[key]=m["type"]
 
     def visit(e, ancestors):
@@ -241,7 +217,7 @@ def check(source, mode="rich", media=()):
                         require(bound[key] in {"video":{"video","animation"},"audio":{"audio","voice_note"}}.get(MEDIA[t],{MEDIA[t]}),"wrong media type")
                         used[key]=True
                     else:
-                        require(mode!="draft","use a bound file_id for draft media")
+                        require(not reuse_only,"use a bound file_id for drafts and inline messages")
                         web(src)
             if t in ("table","tr","ul","ol","tg-button-row","figure","tg-collage","tg-slideshow"):
                 allowed={"table":{"tr","caption"},"tr":{"td","th"},"ul":{"li"},"ol":{"li"},
@@ -261,21 +237,15 @@ def check(source, mode="rich", media=()):
             require(t not in parents or parent in parents[t],"invalid parent for "+t)
             if t=="input":
                 require(a.get("type")=="checkbox","only list checkboxes")
+            if t in ("ol","li"):
+                require(a.get("type","1") in ("1","i","I","a","A"), "bad ordered list type")
+                require(re.fullmatch("-?[0-9]+",a.get("start" if t=="ol" else "value","1")), "bad list number")
             if t=="tg-button-row":
+                require(len(kids)<=8, "Rich button rows support 1–8 buttons")
                 require(a.get("align","center") in ("left","center","right"),"bad alignment")
             if t=="tg-button":
-                kind=a.get("type")
-                attr={"callback_data":"data","url":"url","copy_text":"text","web_app":"url","disabled":None}
-                require(kind in attr and set(a)-{"type","style"}==({attr[kind]} if attr[kind] else set()),"bad or unsupported button action")
+                html_action(a)
                 require(set(kids)<={"tg-time","tg-emoji"} and "".join(e.itertext()).strip(),"invalid button label")
-                require(a.get("style","") in ("","primary","danger","success") or (a["style"]=="link" and kind=="callback_data"),"bad button style")
-                if "url" in a:
-                    web(a["url"])
-                    require(kind!="web_app" or a["url"].startswith("https://"),"Mini App requires HTTPS")
-                if "data" in a:
-                    require(1<=len(a["data"].encode())<=64,"callback must be 1–64 UTF-8 bytes")
-                if "text" in a:
-                    require(1<=len(a["text"])<=256,"copy text must be 1–256 characters")
         for child in e:
             visit(child,ancestors+[t])
     visit(root,[])
@@ -304,7 +274,6 @@ def build(mode, chat_id, source, media=(), photo=None, draft_id=None, *,
     report=check(source,mode,media)
     payload={"chat_id":chat_id}
     if reply_markup is not None:
-        from inline_keyboard import validate_keyboard
         require(mode!="draft", "drafts do not take reply_markup")
         report["custom_emoji_ids"].extend(validate_keyboard(reply_markup))
         payload["reply_markup"]=deepcopy(reply_markup)

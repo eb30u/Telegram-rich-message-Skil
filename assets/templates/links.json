@@ -1,0 +1,4 @@
+{
+  "is_rtl": true,
+  "html": "<h2>راهنمای ابزارها</h2><p>برای تنظیم اندازهٔ تصویر، ابتدا راهنمای کوتاه را ببینید.</p><figure><video src=\"https://example.org/resize.mp4\"></video><figcaption>تنظیم نسبت تصویر</figcaption></figure>\n<tg-button-row><tg-button type=\"url\" style=\"primary\" url=\"https://example.org/help\">راهنمای کامل</tg-button></tg-button-row>"
+}

@@ -1,0 +1,20 @@
+{
+  "is_rtl": true,
+  "markdown": "## درس پنجم | میانگین وزنی\n\nاگر دو تمرین با ضرایب **۲** و **۳** داشته باشیم، نمرهٔ کل چقدر است؟\n\n![](tg://photo?id=board \"یادداشت‌های روی تخته\")\n\n| تمرین | نمره | ضریب |\n|:---|---:|---:|\n| یک | ۱۶ | ۲ |\n| دو | ۱۹ | ۳ |\n\n$$m=\\frac{16\\times 2+19\\times 3}{5}$$\n\nپاسخ را بعد از محاسبه باز کنید. ||۱۷٫۸||\n\n![](tg://document?id=exercises \"تمرین‌های بیشتر\")",
+  "media": [
+    {
+      "id": "board",
+      "media": {
+        "type": "photo",
+        "media": "attach://board"
+      }
+    },
+    {
+      "id": "exercises",
+      "media": {
+        "type": "document",
+        "media": "attach://worksheet"
+      }
+    }
+  ]
+}

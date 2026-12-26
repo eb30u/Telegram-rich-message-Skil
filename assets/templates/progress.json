@@ -1,0 +1,56 @@
+{
+  "is_rtl": true,
+  "blocks": [
+    {
+      "type": "heading",
+      "size": 2,
+      "text": "آماده‌سازی فصل هشتم"
+    },
+    {
+      "type": "paragraph",
+      "text": "۱۸ صفحه از ۲۴ صفحه ترجمه شد."
+    },
+    {
+      "type": "mathematical_expression",
+      "expression": "18/24=75\\%"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "has_checkbox": true,
+          "is_checked": true,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "استخراج متن"
+            }
+          ]
+        },
+        {
+          "has_checkbox": true,
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "بازبینی نهایی"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "buttons",
+      "buttons": [
+        {
+          "text": "بررسی وضعیت",
+          "style": "link",
+          "callback_data": "job:8:status"
+        },
+        {
+          "text": "دریافت فایل",
+          "disabled": {}
+        }
+      ]
+    }
+  ]
+}

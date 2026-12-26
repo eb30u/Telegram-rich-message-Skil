@@ -1,0 +1,93 @@
+{
+  "is_rtl": true,
+  "blocks": [
+    {
+      "type": "heading",
+      "size": 2,
+      "text": "گزارش هفتگی گروه ترجمه"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        "این هفته ",
+        {
+          "type": "bold",
+          "text": "۱۲۰ صفحه"
+        },
+        " را بازبینی کردیم و به هدف هفتگی رسیدیم."
+      ]
+    },
+    {
+      "type": "photo",
+      "photo": {
+        "type": "photo",
+        "media": "attach://chart"
+      },
+      "caption": {
+        "text": "پنجشنبه با ۲۴ صفحه، شلوغ‌ترین روز هفته بود.",
+        "credit": "داده‌های نمونهٔ گروه ترجمه"
+      }
+    },
+    {
+      "type": "details",
+      "summary": "مقایسه با هدف هفتگی",
+      "blocks": [
+        {
+          "type": "table",
+          "is_striped": true,
+          "is_compact": true,
+          "cells": [
+            [
+              {
+                "text": "شاخص",
+                "align": "right",
+                "valign": "middle",
+                "is_header": true
+              },
+              {
+                "text": "صفحه",
+                "align": "right",
+                "valign": "middle",
+                "is_header": true
+              }
+            ],
+            [
+              {
+                "text": "هدف",
+                "align": "right",
+                "valign": "middle"
+              },
+              {
+                "text": "۱۲۰",
+                "align": "right",
+                "valign": "middle"
+              }
+            ],
+            [
+              {
+                "text": "بازبینی‌شده",
+                "align": "right",
+                "valign": "middle"
+              },
+              {
+                "text": "۱۲۰",
+                "align": "right",
+                "valign": "middle"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "document": {
+        "type": "document",
+        "media": "attach://data"
+      },
+      "caption": {
+        "text": "آمار روزانه برای تحلیل در صفحه‌گسترده"
+      }
+    }
+  ]
+}

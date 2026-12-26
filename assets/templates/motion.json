@@ -1,0 +1,13 @@
+{
+  "html": "<h2>چطور حالت شب را روشن کنم؟</h2>\n<figure><video src=\"tg://video?id=night_mode_demo\"></video><figcaption>روی چرخ‌دندهٔ بالای صفحه بزنید، «حالت شب» را روشن کنید و «ذخیره» را بزنید.</figcaption></figure>\n<p>برای بازگشت به پس‌زمینهٔ روشن، همین مسیر را طی کنید و «حالت شب» را خاموش کنید.</p>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "night_mode_demo",
+      "media": {
+        "type": "animation",
+        "media": "attach://night_mode_demo"
+      }
+    }
+  ]
+}

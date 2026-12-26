@@ -1,0 +1,20 @@
+{
+  "html": "<h2>درس چهارم | دکمهٔ اصلی کجاست؟</h2>\n<p>در این ویدئو صفحهٔ ثبت‌نام را بازطراحی می‌کنیم. قبل از دیدن طرح دوم، ویدئو را نگه دارید و ببینید اول کدام دکمه توجهتان را جلب می‌کند.</p>\n<video src=\"tg://video?id=lesson_video\"></video>\n<figure><tg-document src=\"tg://document?id=lesson_pdf\"></tg-document><figcaption>جزوهٔ درس و تمرین صفحهٔ ۱۲</figcaption></figure>\n<h2>مراحل تمرین</h2>\n<ul>\n<li><input type=\"checkbox\" checked/> انتخاب صفحهٔ ثبت‌نام برای بازطراحی</li>\n<li><input type=\"checkbox\"/> تعیین هدف اصلی کاربر</li>\n<li><input type=\"checkbox\"/> تغییر اندازه یا رنگ دکمهٔ اصلی</li>\n<li><input type=\"checkbox\"/> مقایسهٔ دو طرح در اندازهٔ واقعی صفحهٔ گوشی</li>\n</ul>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "lesson_video",
+      "media": {
+        "type": "video",
+        "media": "attach://lesson_video"
+      }
+    },
+    {
+      "id": "lesson_pdf",
+      "media": {
+        "type": "document",
+        "media": "attach://lesson_pdf"
+      }
+    }
+  ]
+}

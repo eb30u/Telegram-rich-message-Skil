@@ -1,7 +1,7 @@
 interface:
   display_name: "Telegram Rich HTML"
-  short_description: "ساخت، تقسیم و ویرایش پیام فارسی تلگرام با عکس و دکمه"
-  default_prompt: "با $telegram-rich-html یک گزارش فارسی با عکس و دکمه بساز و درخواست ارسال و ویرایش آن را آفلاین بررسی کن."
+  short_description: "ساخت ریچ‌مسیج تلگرام با ۲۰ قالب فارسی، مدیا و دکمه"
+  default_prompt: "با $telegram-rich-html قالب گزارش هفتگی با نمودار و فایل CSV را بساز و پیوست‌ها را آفلاین بررسی کن."
   icon_small: "./assets/icon.svg"
   icon_large: "./assets/icon.svg"
 policy:

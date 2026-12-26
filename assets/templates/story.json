@@ -1,0 +1,58 @@
+{
+  "is_rtl": true,
+  "blocks": [
+    {
+      "type": "anchor",
+      "name": "start"
+    },
+    {
+      "type": "heading",
+      "size": 2,
+      "text": "چند ثانیه پیش از باران"
+    },
+    {
+      "type": "pullquote",
+      "text": "صدای باران زودتر از قطره‌هایش رسید.",
+      "credit": "از دفتر صداهای شهر"
+    },
+    {
+      "type": "slideshow",
+      "blocks": [
+        {
+          "type": "photo",
+          "photo": {
+            "type": "photo",
+            "media": "attach://sky"
+          }
+        },
+        {
+          "type": "photo",
+          "photo": {
+            "type": "photo",
+            "media": "attach://rain"
+          }
+        }
+      ]
+    },
+    {
+      "type": "voice_note",
+      "voice_note": {
+        "type": "voice_note",
+        "media": "attach://reading"
+      },
+      "caption": {
+        "text": "روایت کوتاه را بشنوید."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "anchor_link",
+          "text": "بازگشت به عنوان",
+          "anchor_name": "start"
+        }
+      ]
+    }
+  ]
+}

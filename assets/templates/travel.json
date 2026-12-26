@@ -1,0 +1,27 @@
+{
+  "html": "<h2>پیاده‌روی با دوربین در مرکز تهران</h2>\n<p>برای عکاسی از یک خیابان، سه قاب پیدا کنید. اول از دور به ردیف مغازه‌ها نگاه کنید. بعد نزدیک‌تر بروید و از دو سوژهٔ کوچک‌تر عکس بگیرید.</p>\n<tg-slideshow><img src=\"tg://photo?id=slide_shopfronts\"/><img src=\"tg://photo?id=slide_sign\"/><img src=\"tg://photo?id=slide_reflection\"/><figcaption>ردیف مغازه‌ها، حروف یک تابلوی قدیمی و بازتاب درخت‌ها در شیشهٔ ویترین</figcaption></tg-slideshow>\n<figure><tg-map lat=\"35.7\" long=\"51.4\" zoom=\"11\"/><figcaption>محدودهٔ تقریبی مرکز تهران برای انتخاب مسیر پیاده‌روی</figcaption></figure>\n<p>سه عکس را کنار هم بگذارید. کدام جزئیات در نمای باز از چشمتان دور مانده بود؟</p>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "slide_shopfronts",
+      "media": {
+        "type": "photo",
+        "media": "fileid_tehran_shopfronts_01"
+      }
+    },
+    {
+      "id": "slide_sign",
+      "media": {
+        "type": "photo",
+        "media": "fileid_tehran_sign_02"
+      }
+    },
+    {
+      "id": "slide_reflection",
+      "media": {
+        "type": "photo",
+        "media": "fileid_tehran_reflection_03"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "html": "<h2>ساعت جلسهٔ فردا تغییر کرد</h2>\n<audio src=\"tg://audio?id=voice_note\"></audio>\n<p><b>متن پیام صوتی</b></p>\n<p>سلام، جلسهٔ فردا به‌جای ساعت ده، ساعت یازده توی اتاق جلسات طبقهٔ دوم برگزار می‌شه. اگه این ساعت براتون مناسب نیست، خبر بدین تا هماهنگ کنیم.</p>\n<tg-button-row><tg-button type=\"callback_data\" data=\"voice_feedback_received\">پیام را دیدم</tg-button><tg-button type=\"callback_data\" data=\"voice_feedback_followup\">زمان دیگری می‌خواهم</tg-button></tg-button-row>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "voice_note",
+      "media": {
+        "type": "voice_note",
+        "media": "attach://voice_note"
+      }
+    }
+  ]
+}

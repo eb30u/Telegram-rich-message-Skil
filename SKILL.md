@@ -1,9 +1,15 @@
 ---
 name: telegram-rich-html
-description: "Build, edit, split and debug Telegram Rich HTML, classic bot HTML and captions. Use for sendRichMessage, Persian RTL posts, inline keyboards, custom emoji, media bindings, streaming drafts and Telegram parse errors (ریچ مسیج، پیام فارسی تلگرام، دکمه شیشه‌ای، ایموجی پریمیوم، خطای پارس). Includes TDLib user-session guidance."
+description: "Build and debug Telegram Rich HTML, Rich Markdown, native JSON blocks, classic bot HTML and captions. Includes Persian templates, multimedia, collages, slideshows and multipart uploads. Use for sendRichMessage, Persian RTL posts, inline keyboards, custom emoji, media bindings, streaming drafts and Telegram parse errors (ریچ مسیج، پیام فارسی تلگرام، دکمه شیشه‌ای، ایموجی پریمیوم، خطای پارس). Includes TDLib user-session guidance."
 ---
 
 # Telegram Rich HTML
+
+## Start from the requested message
+
+- For a design or working example pick a [Persian template](references/templates.md). Use the [offline gallery](assets/gallery.html) to preview samples or copy JSON when requested. Its layout is illustrative. The weekly report ships with a chart and CSV. The night-mode guide ships with a silent MP4 animation. Distinguish included files from sample IDs, URLs, destinations and unimplemented callbacks.
+- For Rich Markdown, native blocks, mixed uploads, inline results, ephemeral replies, advanced buttons or method options use [Rich formats and operations](references/rich.md). Keep existing authored Markdown intact. For structured data use typed blocks to keep literal text separate from markup. For large HTML, split only at independent boundaries.
+- Ask for a missing media file or file ID only when a real send depends on it. In a draft, identify each required upload, its type and its multipart name. Keep a figure beside the text it illustrates. Use a collage for comparison and a slideshow for a sequence.
 
 ## Choose the outgoing operation
 
@@ -15,6 +21,7 @@ Inspect the actual sender, installed SDK, chat type, existing handler and desire
 | Photo with a caption | `sendPhoto` with `photo`, `caption` and HTML mode |
 | Headings, tables, maps, embedded files, collapsible details or explicit RTL | `sendRichMessage` with `rich_message.html`. Set `rich_message.is_rtl` for Persian. Omit `text` and `parse_mode`. Use exactly one of HTML, Markdown or blocks. |
 | Change an existing message | `editMessageText` with classic or Rich content. Use `editMessageCaption` for a caption. Keep the target ID and explicitly preserve any required keyboard. |
+| Inline result or short-lived response | Wrap the input in `InputRichMessageContent` for inline queries. For ephemeral messages, send with `ephemeral_message_parameters` and edit with `editEphemeralMessageText`. |
 | Stream a private preview | `sendRichMessageDraft` with stable nonzero draft ID. On normal completion send the final message once, without draft-only tags. |
 
 ## Compose for the reader
@@ -30,11 +37,14 @@ Inspect the actual sender, installed SDK, chat type, existing handler and desire
 Run from the skill directory with Python 3.10+ and UTF-8 input. On Windows `py -3.12` can replace `python`.
 
 ```sh
+python scripts/rich_message.py --list
+python scripts/rich_message.py --template weekly --sample-files --chat-id 123
+python scripts/rich_message.py message.json --chat-id 123
 python scripts/plan.py rich assets/report.html --chat-id 123 --media assets/media.json --keyboard assets/keyboard.json
 python scripts/telegram_html.py classic message.html
 ```
 
-See [offline recipes](references/offline.md) for edits, long responses, RTL/LTR, drafts, keyboards and locating a parser byte offset. The planner prints complete request data, so keep private output local. Run project tests for integration changes. For unsupported constructs or a version mismatch, verify against [official references](references/evidence.md) and the installed SDK. The checker covers a conservative HTML subset of Bot API 10.5.
+See [offline recipes](references/offline.md) for edits, long responses, RTL/LTR, drafts, keyboards and locating a parser byte offset. The planner prints complete request data, so keep private output local. Run project tests for integration changes. For unsupported constructs or a version mismatch, verify against [official references](references/evidence.md) and the installed SDK. The checker targets Bot API 10.5. Rich Markdown lint and size counts are estimates. Validate project-specific options separately.
 
 ## Verify the outcome
 

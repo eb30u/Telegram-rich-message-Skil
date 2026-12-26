@@ -1,0 +1,27 @@
+{
+  "html": "<h2>بسته را به پست تحویل دادیم</h2>\n<p>شمارهٔ سفارش <code>SR-4821</code></p>\n<p>کد رهگیری <code>SR-4821-9075</code></p>\n<tg-button-row><tg-button type=\"copy_text\" text=\"SR-4821-9075\">کپی کد رهگیری</tg-button></tg-button-row>\n<figure><img src=\"tg://photo?id=package_photo\"/><figcaption>بسته‌بندی نهایی سفارش<cite>واحد انبار</cite></figcaption></figure>\n<figure><video src=\"tg://video?id=handover_video\"></video><figcaption>لحظهٔ تحویل بسته به مأمور پست</figcaption></figure>\n<figure><tg-document src=\"tg://document?id=delivery_note\"></tg-document><figcaption>رسید خرید و ضمانت‌نامه را برای پیگیری‌های بعدی نگه دارید.</figcaption></figure>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "package_photo",
+      "media": {
+        "type": "photo",
+        "media": "attach://package_photo"
+      }
+    },
+    {
+      "id": "handover_video",
+      "media": {
+        "type": "video",
+        "media": "fileid_delivery_handover_01"
+      }
+    },
+    {
+      "id": "delivery_note",
+      "media": {
+        "type": "document",
+        "media": "attach://delivery_note"
+      }
+    }
+  ]
+}

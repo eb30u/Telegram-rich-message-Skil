@@ -1,0 +1,4 @@
+{
+  "is_rtl": true,
+  "html": "<h2>کارت معرفی کتاب</h2><p>برای فرستادن معرفی کتاب «کوچهٔ باران» یکی از مقصدها را انتخاب کنید.</p>\n<tg-button-row><tg-button type=\"switch_inline_query_current_chat\" query=\"book 7\">همین گفت‌وگو</tg-button><tg-button type=\"switch_inline_query\" query=\"book 7\">گفت‌وگوی دیگر</tg-button></tg-button-row>\n<tg-button-row><tg-button type=\"switch_inline_query_chosen_chat\" query=\"book 7\" allow-user-chats allow-group-chats>دوست یا گروه</tg-button></tg-button-row>"
+}

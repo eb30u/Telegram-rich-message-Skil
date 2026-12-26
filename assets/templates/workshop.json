@@ -1,0 +1,4 @@
+{
+  "is_rtl": true,
+  "html": "<h2>کارگاه طراحی جلد</h2>\n<p>شروع کارگاه <tg-time unix=\"1838113200\" format=\"wDT\">به وقت محلی</tg-time> است.</p>\n<aside>یک کتاب با جلدی که دوست دارید همراه بیاورید.<cite>گروه طراحی</cite></aside>\n<tg-button-row><tg-button type=\"web_app\" url=\"https://example.org/register\" style=\"primary\">انتخاب سانس</tg-button></tg-button-row>\n<tg-button-row><tg-button type=\"login_url\" url=\"https://example.org/account\" forward-text=\"حساب کاربری\">ورود به حساب</tg-button></tg-button-row>"
+}

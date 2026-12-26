@@ -23,7 +23,7 @@ def sections(source, rich):
             continue
         else:
             boundary = rich and not depth and match[1] in blocks and match[1] != "hr"
-            depth += match[1] not in VOID
+            depth += match[1] not in VOID and not match[3]
             if not boundary:
                 continue
             end = match.start()

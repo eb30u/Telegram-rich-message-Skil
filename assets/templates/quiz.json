@@ -1,0 +1,4 @@
+{
+  "is_rtl": true,
+  "html": "<h2>تمرین کوتاه شیمی</h2><p>در یک مولکول H<sub>2</sub>O چند اتم داریم؟</p><tg-button-row><tg-button type=\"callback_data\" data=\"q:4:2\">۲</tg-button><tg-button type=\"callback_data\" data=\"q:4:3\">۳</tg-button><tg-button type=\"callback_data\" data=\"q:4:4\">۴</tg-button></tg-button-row>\n<details><summary>راهنمایی</summary><p>عدد کوچک بعد از نماد، تعداد اتم‌های همان عنصر را نشان می‌دهد.</p></details>"
+}

@@ -1,0 +1,39 @@
+{
+  "is_rtl": true,
+  "blocks": [
+    {
+      "type": "heading",
+      "size": 2,
+      "text": "پشت صحنهٔ یک نمای شب"
+    },
+    {
+      "type": "paragraph",
+      "text": "در ثانیهٔ پنجم، قبل از روشن شدن چراغ، به بازتاب شیشه دقت کنید."
+    },
+    {
+      "type": "video",
+      "video": {
+        "type": "video",
+        "media": "attach://clip",
+        "thumbnail": "attach://thumb",
+        "cover": "attach://poster",
+        "start_timestamp": 5,
+        "supports_streaming": true
+      },
+      "caption": {
+        "text": "آزمایش نور محیط و نور موضعی"
+      }
+    },
+    {
+      "type": "buttons",
+      "align": "center",
+      "buttons": [
+        {
+          "text": "پخش نسخهٔ دوم",
+          "style": "primary",
+          "callback_data": "scene:02"
+        }
+      ]
+    }
+  ]
+}

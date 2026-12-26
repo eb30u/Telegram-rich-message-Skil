@@ -1,0 +1,20 @@
+{
+  "html": "<h2>فصل سوم | نامهٔ بی‌نشان</h2>\n<p>مریم دفترچهٔ پدربزرگ را که باز کرد، پاکتی روی زمین افتاد. روی پاکت فقط یک جمله به خط خودش بود.</p>\n<p><i>«مریم، تا باران بند نیامده بازش نکن.»</i></p>\n<figure><tg-document src=\"tg://document?id=chapter_pdf\"></tg-document><figcaption>فصل کامل با یادداشت‌های نویسنده، نسخهٔ PDF</figcaption></figure>\n<figure><img src=\"tg://photo?id=chapter_art\" tg-spoiler/><figcaption>این تصویر پایان فصل را لو می‌دهد. بعد از خواندن داستان روی آن بزنید.<cite>تصویرگری نگار مهرآیین</cite></figcaption></figure>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "chapter_art",
+      "media": {
+        "type": "photo",
+        "media": "attach://chapter_art"
+      }
+    },
+    {
+      "id": "chapter_pdf",
+      "media": {
+        "type": "document",
+        "media": "attach://chapter_pdf"
+      }
+    }
+  ]
+}

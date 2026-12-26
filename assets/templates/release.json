@@ -1,0 +1,4 @@
+{
+  "is_rtl": true,
+  "html": "<a name=\"top\"></a><h2>نسخهٔ دوم ابزار گزارش‌گیری</h2>\n<p>خروجی جدول حالا با <mark>UTF-8</mark> ذخیره می‌شود. <a href=\"#usage\">روش استفاده</a></p>\n<blockquote expandable><p>در نسخهٔ قبلی بعضی نام‌های فارسی هنگام باز کردن CSV ناخوانا بودند.</p><cite>گزارش تیم پشتیبانی</cite></blockquote>\n<a name=\"usage\"></a><h3>گرفتن خروجی</h3>\n<pre><code class=\"language-python\">report.export(\"pages.csv\", encoding=\"utf-8-sig\")</code></pre>\n<p>برای بررسی فایل، سطر اول را باز کنید. <a href=\"#note\">یادداشت</a></p>\n<tg-reference name=\"note\">هنگام وارد کردن فایل، جداکننده را روی ویرگول بگذارید.</tg-reference>\n<footer><a href=\"#top\">بازگشت به ابتدا</a></footer>"
+}

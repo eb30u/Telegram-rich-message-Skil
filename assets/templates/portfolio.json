@@ -1,0 +1,27 @@
+{
+  "html": "<h2>مرمت خانهٔ گلستان</h2>\n<p>قوس آجری ایوان ترک برداشته بود. آجرها را شماره‌گذاری کردیم تا هنگام بازچینی، هر قطعه به جای خودش برگردد.</p>\n<tg-collage><img src=\"tg://photo?id=project_photo_yard\"/><img src=\"tg://photo?id=project_photo_brick\"/><video src=\"tg://video?id=project_clip\"></video><figcaption>حیاط مرکزی، نمای نزدیک آجرکاری و ویدئوی بازچینی قوس<cite>دفتر معماری نیلا</cite></figcaption></tg-collage>\n<details><summary>مشخصات پروژه</summary><ul><li>مدت مرمت کل بنا ۱۸ ماه</li><li>مساحت زمین ۴۲۰ مترمربع</li><li>زیربنای مرمت‌شده ۲۸۰ مترمربع</li></ul></details>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "project_photo_yard",
+      "media": {
+        "type": "photo",
+        "media": "attach://project_photo_yard"
+      }
+    },
+    {
+      "id": "project_photo_brick",
+      "media": {
+        "type": "photo",
+        "media": "attach://project_photo_brick"
+      }
+    },
+    {
+      "id": "project_clip",
+      "media": {
+        "type": "video",
+        "media": "attach://project_clip"
+      }
+    }
+  ]
+}

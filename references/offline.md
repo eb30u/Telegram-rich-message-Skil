@@ -22,10 +22,10 @@ python scripts/plan.py rich update.html --chat-id 123 --edit 44 --ltr --skip-ent
 python scripts/plan.py draft preview.html --chat-id 123 --draft-id 7
 ```
 
-- Direct edits use a positive message ID. A caption edit replaces only the caption and any specified keyboard. An empty caption clears it. To keep an existing keyboard supply it explicitly. For inline IDs or business connections use the project's sender.
+- Direct edits use a positive message ID. A caption edit replaces only the caption and any specified keyboard. An empty caption clears it. To keep an existing keyboard supply it explicitly. For Rich inline IDs or business connections use [the JSON planner](rich.md) and the project's sender.
 - Rich and draft default to RTL for compatibility. Use `--ltr` for English. Use `--skip-entity-detection` to suppress automatic Rich links and mentions.
 - Drafts need a private chat and previously uploaded media IDs in this checker. Omit the keyboard. A preview expires. See [streaming](integration.md#updates) for cancellation and finalization.
-- `--keyboard` accepts an InlineKeyboardMarkup object. Each button takes plain text, optional style and icon, and one action from HTTP(S) `url`, `callback_data`, `copy_text` or HTTPS `web_app`. Verify chat eligibility separately. The image in a Rich block and the inline keyboard have independent payload fields.
+- `--keyboard` accepts an InlineKeyboardMarkup object. Each button takes plain text, optional style and icon, and one action. See [Rich formats and operations](rich.md) for supported actions including login, disabled buttons and inline queries. Verify chat eligibility separately. The image in a Rich block and the inline keyboard have independent payload fields.
 
 ## Split long content
 

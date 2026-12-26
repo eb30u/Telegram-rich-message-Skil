@@ -73,7 +73,8 @@ def encode(payload,files):
 def api(method,payload,files=None):
     """Explicit network operation. Keep TELEGRAM_BOT_TOKEN server-side."""
     require(method in {"getStickerSet","getCustomEmojiStickers","sendRichMessage",
-        "sendMessage","sendPhoto","editMessageText","editMessageCaption","sendRichMessageDraft"},"unsupported method")
+        "sendMessage","sendPhoto","editMessageText","editMessageCaption","editEphemeralMessageText",
+        "sendRichMessageDraft"},"unsupported method")
     token=os.environ["TELEGRAM_BOT_TOKEN"]
     require(re.fullmatch(r"[0-9]+:[A-Za-z0-9_-]+",token),"invalid token format")
     mime,body=encode(payload,files)

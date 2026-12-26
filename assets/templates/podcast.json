@@ -1,0 +1,20 @@
+{
+  "html": "<h2>صدای شهر | قسمت هفدهم</h2>\n<p>وقتی خودروها از یک کوچه کنار می‌روند، چه صداهایی را دوباره می‌شنویم؟ در این قسمت به پیاده‌راه سروستان سر می‌زنیم.</p>\n<figure><img src=\"tg://photo?id=episode_cover\"/><figcaption>صبح در پیاده‌راه سروستان<cite>طرح جلد سارا نیک‌آیین</cite></figcaption></figure>\n<figure><audio src=\"tg://audio?id=episode_audio\"></audio><figcaption>گفت‌وگو با آرش پارسا، ۲۴ دقیقه</figcaption></figure>\n<details><summary>بخشی از گفت‌وگو</summary><p><b>میزبان</b> اولین صدایی که بعد از تغییر کوچه شنیدید چه بود؟</p><p><b>آرش</b> زنگ دوچرخهٔ نانوا. هر روز از اینجا رد می‌شد، اما من تا آن صبح صدای زنگش را نشنیده بودم.</p></details>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "episode_cover",
+      "media": {
+        "type": "photo",
+        "media": "attach://episode_cover"
+      }
+    },
+    {
+      "id": "episode_audio",
+      "media": {
+        "type": "audio",
+        "media": "attach://episode_audio"
+      }
+    }
+  ]
+}
