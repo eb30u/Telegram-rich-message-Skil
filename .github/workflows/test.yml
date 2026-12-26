@@ -17,4 +17,6 @@ jobs:
       - run: python scripts/examples.py
       - run: python scripts/rich_message.py --template weekly --chat-id 123 --sample-files
       - run: python scripts/rich_message.py --template motion --chat-id 123 --sample-files
+      - run: python scripts/rich_message.py --template collage --chat-id 123 --sample-files
+      - run: python scripts/rich_message.py --template slideshow --chat-id 123 --sample-files
       - run: python scripts/plan.py rich assets/report.html --chat-id 123 --media assets/media.json --keyboard assets/keyboard.json

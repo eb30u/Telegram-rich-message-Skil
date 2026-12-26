@@ -2,13 +2,20 @@
 
 Build and debug Telegram bot messages with a Persian-first agent skill. Plan Rich HTML, Rich Markdown, native JSON blocks, classic text, photo captions, draft previews, inline results and edits. Validate keyboard actions, media bindings, maps, tables and custom emoji offline with Python 3.10+ and the standard library.
 
-## ۲۰ قالب فارسی ریچ‌مسیج
+## ۲۲ قالب فارسی ریچ‌مسیج
 
 [گالری آفلاین](assets/gallery.html) · [فهرست قالب‌ها و فایل‌های لازم](references/templates.md) · [راهنمای فنی](references/rich.md)
 
 برای پیش‌نمایش، کپی یا ذخیرهٔ JSON هر قالب، فایل `assets/gallery.html` را از بستهٔ دانلودشده در مرورگر باز کنید. نمایش گالری تقریبی است و دکمه‌های ربات در آن پیامی نمی‌فرستند.
 
-برای گزارش هفتگی، نمودار و فایل CSV واقعی با داده‌های نمونه داخل بسته‌اند. راهنمای حالت شب هم یک [انیمیشن کوتاه](assets/sample/night.mp4) دارد. برای بقیهٔ نمونه‌ها، فایل‌ها، شناسه‌ها، آدرس‌ها و دکمه‌ها را طبق راهنما جایگزین کنید.
+برای گزارش هفتگی، نمودار و فایل CSV واقعی با داده‌های نمونه داخل بسته‌اند. راهنمای حالت شب هم یک [انیمیشن کوتاه](assets/sample/night.mp4) دارد.
+
+دو نمونهٔ دیگر را هم می‌توانید با فایل‌های داخل بسته امتحان کنید.
+
+- [کلاژ خانهٔ بروجردی‌ها](assets/templates/collage.json) با دو عکس از کاشان و [ویدئوی شکل‌گیری شمسه](assets/sample/rosette.mp4)
+- [اسلایدشوی بازار تهران](assets/templates/slideshow.json) با سه عکس، [ویدئوی نقش فرش](assets/sample/weave.mp4) و نقشهٔ بازار
+
+[عکس‌ها و مجوزهایشان](assets/sample/CREDITS.md) را در پوشهٔ نمونه‌ها ببینید. برای بقیهٔ نمونه‌ها، فایل‌ها، شناسه‌ها، آدرس‌ها و دکمه‌ها را طبق راهنما جایگزین کنید.
 
 ![نمودار تعداد صفحات بازبینی‌شده در هفت روز](assets/sample/pages.png)
 
@@ -20,6 +27,8 @@ Build and debug Telegram bot messages with a Persian-first agent skill. Plan Ric
 python scripts/rich_message.py --list
 python scripts/rich_message.py --template weekly --chat-id 123 --sample-files
 python scripts/rich_message.py --template motion --chat-id 123 --sample-files
+python scripts/rich_message.py --template collage --chat-id 123 --sample-files
+python scripts/rich_message.py --template slideshow --chat-id 123 --sample-files
 ```
 
 خروجی شامل نام متد، محتوای درخواست و گزارش اعتبارسنجی است. این دستور به توکن نیاز ندارد و چیزی ارسال نمی‌کند. شناسهٔ چت در این نمونه‌ها آزمایشی است.
@@ -31,7 +40,7 @@ python scripts/rich_message.py --template motion --chat-id 123 --sample-files
 Run in the agent's skills directory or extract the ZIP there. Keep `SKILL.md` at the root of `telegram-rich-html`.
 
 ```sh
-git clone https://github.com/eb30u/Telegram-rich-message-Skil.git telegram-rich-html
+git clone --branch improve/telegram-rich-html https://github.com/eb30u/Telegram-rich-message-Skil.git telegram-rich-html
 cd telegram-rich-html
 python -m unittest discover -s scripts
 python scripts/examples.py

@@ -1,0 +1,35 @@
+{
+  "html": "<h2>اسلایدشو | رنگ‌های بازار تهران</h2>\n<p>در این پیاده‌روی از شلوغی راستهٔ بازار شروع می‌کنیم، کنار بساط خشکبار می‌ایستیم و به فرش‌فروشی می‌رسیم.</p>\n<tg-slideshow><img src=\"tg://photo?id=passage\"/><img src=\"tg://photo?id=nuts\"/><img src=\"tg://photo?id=carpets\"/><video src=\"tg://video?id=weave\"></video><figcaption>سه عکس از بازار و یک ویدئوی کوتاه از شکل‌گیری نقش فرش</figcaption></tg-slideshow>\n<figure><tg-map lat=\"35.676\" long=\"51.419\" zoom=\"15\"/><figcaption>محدودهٔ بازار بزرگ تهران</figcaption></figure>\n<p>کدام رنگ را هم در بساط خشکبار می‌بینید و هم در نقش فرش‌ها؟</p>\n<details><summary>عکاس‌ها و مجوزها</summary><ul><li><a href=\"https://commons.wikimedia.org/wiki/File:Teher%C3%A1nsk%C3%BD_bazar.jpg\">Ondřej Žváček</a> · <a href=\"https://creativecommons.org/licenses/by/2.5/\">CC BY 2.5</a></li><li><a href=\"https://commons.wikimedia.org/wiki/File:Tehran_entry_to_bazar.JPG\">Horstovich</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a></li><li><a href=\"https://commons.wikimedia.org/wiki/File:Grand_Bazaar,_Tehran_(41723621435).jpg\">Ninara</a> · <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a></li></ul></details>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "passage",
+      "media": {
+        "type": "photo",
+        "media": "attach://passage"
+      }
+    },
+    {
+      "id": "nuts",
+      "media": {
+        "type": "photo",
+        "media": "attach://nuts"
+      }
+    },
+    {
+      "id": "carpets",
+      "media": {
+        "type": "photo",
+        "media": "attach://carpets"
+      }
+    },
+    {
+      "id": "weave",
+      "media": {
+        "type": "video",
+        "media": "attach://weave",
+        "supports_streaming": true
+      }
+    }
+  ]
+}

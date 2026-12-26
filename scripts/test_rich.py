@@ -1,6 +1,7 @@
 """Contract and integration tests for Rich input, operations and prepared uploads."""
 import csv
 import json
+import re
 import subprocess
 import sys
 import unittest
@@ -181,6 +182,47 @@ class RichTests(unittest.TestCase):
             wrong["blocks"][2]["video"].update(invalid)
             self.assertRaises(ValueError, request, wrong, chat_id=123)
 
+    def test_bundled_mixed_media_groups(self):
+        cases = [
+            ("collage", "tg-collage",
+             [("img", "photo", "yard"), ("img", "photo", "ceiling"),
+              ("video", "video", "rosette")]),
+            ("slideshow", "tg-slideshow",
+             [("img", "photo", "passage"), ("img", "photo", "nuts"),
+              ("img", "photo", "carpets"), ("video", "video", "weave")]),
+        ]
+        for name, tag, expected in cases:
+            with self.subTest(template=name):
+                msg = load_json(TEMPLATES / f"{name}.json")
+                ids = [media_id for _, _, media_id in expected]
+                group = re.search(rf"<{tag}\b[^>]*>(.*?)</{tag}>", msg["html"], re.S)
+                self.assertIsNotNone(group)
+                found = re.findall(
+                    r'<(img|video)\b[^>]*\bsrc="tg://(photo|video)\?id=([^"]+)"',
+                    group.group(1))
+                self.assertEqual(found, expected)
+                if tag == "tg-slideshow":
+                    self.assertLess(msg["html"].index("</tg-slideshow>"),
+                                    msg["html"].index("<tg-map"))
+                bindings = {entry["id"]: entry["media"] for entry in msg["media"]}
+                self.assertEqual(set(bindings), set(ids))
+                files = SAMPLE_FILES[name]
+                self.assertEqual(set(files), set(ids))
+                for _, kind, media_id in expected:
+                    item = bindings[media_id]
+                    self.assertEqual(item["type"], kind)
+                    self.assertEqual(item["media"], f"attach://{media_id}")
+                    with files[media_id].open("rb") as fh:
+                        header = fh.read(12)
+                    if kind == "photo":
+                        self.assertEqual(header[:3], bytes.fromhex("ff d8 ff"))
+                    else:
+                        self.assertEqual(header[4:8], b"ftyp")
+                        self.assertIs(item.get("supports_streaming"), True)
+                self.assertRaises(ValueError, request, msg, INLINE)
+                self.assertRaises(ValueError, request, msg, EDIT,
+                                  inline_message_id="abc")
+
     def test_bundled_uploads_round_trip(self):
         for name, files in SAMPLE_FILES.items():
             msg = load_json(TEMPLATES / f"{name}.json")
@@ -211,7 +253,7 @@ class RichTests(unittest.TestCase):
 
     def test_every_template(self):
         templates = list(TEMPLATES.glob("*.json"))
-        self.assertGreaterEqual(len(templates), 20)
+        self.assertGreaterEqual(len(templates), 22)
         for path in templates:
             with self.subTest(template=path.name):
                 msg = load_json(path)

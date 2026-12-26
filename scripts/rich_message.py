@@ -17,6 +17,17 @@ SAMPLE_DIR = TEMPLATES.parent / "sample"
 SAMPLE_FILES = {
     "weekly": {"chart": SAMPLE_DIR / "pages.png", "data": SAMPLE_DIR / "pages.csv"},
     "motion": {"night_mode_demo": SAMPLE_DIR / "night.mp4"},
+    "collage": {
+        "yard": SAMPLE_DIR / "yard.jpg",
+        "ceiling": SAMPLE_DIR / "ceiling.jpg",
+        "rosette": SAMPLE_DIR / "rosette.mp4",
+    },
+    "slideshow": {
+        "passage": SAMPLE_DIR / "passage.jpg",
+        "nuts": SAMPLE_DIR / "nuts.jpg",
+        "carpets": SAMPLE_DIR / "carpets.jpg",
+        "weave": SAMPLE_DIR / "weave.mp4",
+    },
 }
 SEND = "sendRichMessage"
 DRAFT = "sendRichMessageDraft"
@@ -153,7 +164,8 @@ def main():
     uploads = p.add_mutually_exclusive_group()
     uploads.add_argument("--part", action="append", default=[], metavar="NAME=PATH",
                          help="verify an explicit local upload, repeat for each part")
-    uploads.add_argument("--sample-files", action="store_true", help="check bundled weekly or motion files")
+    uploads.add_argument("--sample-files", action="store_true",
+                         help="check bundled files for " + ", ".join(SAMPLE_FILES))
     group = p.add_mutually_exclusive_group()
     group.add_argument("--edit", type=int, metavar="MESSAGE_ID")
     group.add_argument("--inline-edit", metavar="INLINE_MESSAGE_ID")
@@ -189,7 +201,8 @@ def main():
         require(not (opts.keys() & {"method", "message", "rich_message"}), "provide only method options")
         method, payload, report = request(message, method, **opts, **extra)
         if args.sample_files:
-            require(args.template in SAMPLE_FILES, "use --template weekly or motion with --sample-files")
+            require(args.template in SAMPLE_FILES,
+                    "--sample-files requires --template with one of " + ", ".join(SAMPLE_FILES))
             report["upload_bytes"] = verify_uploads(report, SAMPLE_FILES[args.template])
         if args.part:
             files = {}

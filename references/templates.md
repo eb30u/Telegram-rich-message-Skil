@@ -1,4 +1,4 @@
-# راهنمای ۲۰ قالب فارسی
+# راهنمای ۲۲ قالب فارسی
 
 برای مشاهدهٔ نمونه‌ها و کپی یا ذخیرهٔ کد، [گالری آفلاین](../assets/gallery.html) را از بستهٔ اسکیل در مرورگر باز کنید. ظاهر پیام تقریبی است.
 
@@ -8,16 +8,22 @@
 python scripts/rich_message.py --list
 python scripts/rich_message.py --template weekly --sample-files --chat-id 123
 python scripts/rich_message.py --template motion --sample-files --chat-id 123
+python scripts/rich_message.py --template collage --chat-id 123 --sample-files
+python scripts/rich_message.py --template slideshow --chat-id 123 --sample-files
 python scripts/rich_message.py --template travel --chat-id 123 --edit 42
 python scripts/rich_message.py --template draft --chat-id 123 --draft-id 7
 ```
 
-## دو نمونه با فایل آماده
+## چهار نمونه با فایل آماده
 
 | قالب | محتوای پیام | فایل‌های داخل بسته |
 |---|---|---|
 | [weekly](../assets/templates/weekly.json) | گزارش بازبینی ۱۲۰ صفحه با نمودار، جدول بازشو و آمار روزانه | [نمودار](../assets/sample/pages.png) با نام `chart` و [داده‌ها](../assets/sample/pages.csv) با نام `data` |
 | [motion](../assets/templates/motion.json) | آموزش حالت شب با انیمیشن بی‌صدا | [انیمیشن](../assets/sample/night.mp4) با نام `night_mode_demo` |
+| [collage](../assets/templates/collage.json) | کلاژ خانهٔ بروجردی‌ها در کاشان | [حیاط](../assets/sample/yard.jpg) `yard`، [سقف](../assets/sample/ceiling.jpg) `ceiling` و [ویدئوی شمسه](../assets/sample/rosette.mp4) `rosette` |
+| [slideshow](../assets/templates/slideshow.json) | اسلایدشوی بازار تهران و نقشه | [راسته](../assets/sample/passage.jpg) `passage`، [خشکبار](../assets/sample/nuts.jpg) `nuts`، [فرش‌ها](../assets/sample/carpets.jpg) `carpets` و [ویدئوی نقش فرش](../assets/sample/weave.mp4) `weave` |
+
+هر دو ویدئو شش‌ثانیه‌ای و بی‌صدا هستند. عکس‌ها و ویدئوها را در یک درخواست همراه پیام بفرستید. نام هر پیوست در `SAMPLE_FILES` با نام بعد از `attach://` یکسان است. هنگام استفاده از عکس‌ها بخش «عکاس‌ها و مجوزها» را نگه دارید. [منابع تصاویر](../assets/sample/CREDITS.md)
 
 ## قالب‌های مدیادار دیگر
 

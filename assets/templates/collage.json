@@ -1,0 +1,28 @@
+{
+  "html": "<h2>کلاژ | خانهٔ بروجردی‌ها در کاشان</h2>\n<p>از کنار حوض به ایوان نگاه کنید. حالا در عکس دوم، خط‌های سقف را تا مرکز شمسه دنبال کنید.</p>\n<tg-collage><img src=\"tg://photo?id=yard\"/><img src=\"tg://photo?id=ceiling\"/><video src=\"tg://video?id=rosette\"></video><figcaption>حیاط و سقف خانهٔ بروجردی‌ها، همراه با ویدئوی شکل‌گیری یک شمسهٔ هندسی<cite>کاشان</cite></figcaption></tg-collage>\n<details><summary>عکاس‌ها و مجوزها</summary><ul><li><a href=\"https://commons.wikimedia.org/wiki/File:Borujerdi_House,_Kashan.jpg\">reibai</a> · <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a></li><li><a href=\"https://commons.wikimedia.org/wiki/File:Casa_hist%C3%B3rica_de_Boroujerdi,_Kashan,_Ir%C3%A1n,_2016-09-19,_DD_40-42_HDR.jpg\">Diego Delso, delso.photo</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a></li></ul></details>",
+  "is_rtl": true,
+  "media": [
+    {
+      "id": "yard",
+      "media": {
+        "type": "photo",
+        "media": "attach://yard"
+      }
+    },
+    {
+      "id": "ceiling",
+      "media": {
+        "type": "photo",
+        "media": "attach://ceiling"
+      }
+    },
+    {
+      "id": "rosette",
+      "media": {
+        "type": "video",
+        "media": "attach://rosette",
+        "supports_streaming": true
+      }
+    }
+  ]
+}
