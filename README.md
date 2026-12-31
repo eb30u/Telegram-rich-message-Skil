@@ -1,6 +1,17 @@
 # Telegram Rich HTML
 
-Build and debug Telegram bot messages with a Persian-first agent skill. Plan Rich HTML, Rich Markdown, native JSON blocks, classic text, photo captions, draft previews, inline results and edits. Validate keyboard actions, media bindings, maps, tables and custom emoji offline with Python 3.10+ and the standard library.
+Preview Persian Telegram messages locally, inspect the JSON and validate it before sending. The Python 3.10+ tools use only the standard library.
+
+[Install](#install) · [Command reference](#choose-a-task) · [Offline examples](references/offline.md) · [API integration](references/integration.md)
+
+## از پیش‌نمایش تا JSON
+
+<p align="center">
+  <img src="docs/images/weekly-preview.png" width="49%" alt="پیش‌نمایش فارسی گزارش هفتگی با نمودار">
+  <img src="docs/images/weekly-json.png" width="49%" alt="ساختار JSON همان گزارش در گالری آفلاین">
+</p>
+
+گالری را از پوشهٔ دانلودشده باز کنید. «گزارش هفتگی» را انتخاب کنید و بین «پیش‌نمایش» و «کد JSON» جابه‌جا شوید. با «کپی JSON» می‌توانید همین پیام را در پروژهٔ خودتان ویرایش کنید.
 
 ## ۲۰ قالب فارسی ریچ‌مسیج
 
